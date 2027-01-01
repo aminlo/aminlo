@@ -1,75 +1,27 @@
-<h1 align="center">Hey there, I'm Amin 👋</h1>
+<h1 align="center">Amin Loui Osman</h1>
 
-###
+> `git checkout HEAD~1 -- README.md` — to see full profile !
 
-<p align="left">
-  Student at Dublin City University with an interest in Site Reliability Engineering (SRE) and Software Engineering (SWE), applying engineering principles, tools, and best practices to build scalable, maintainable systems with a strong emphasis on reliability.
-</p>
+DCU student focused on **SRE** and **Software Engineering** — building reliable, scalable systems.
 
-#### Tech Stack
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-00BFFF?style=flat-square&logo=githubactions&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Pub/Sub](https://img.shields.io/badge/Pub%2FSub-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-**Languages:**  
-![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Frontend / UI:**  
-![React](https://img.shields.io/badge/React-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%237952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Backend / Systems:**  
-![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-%23000000.svg?style=for-the-badge&logoColor=white)
-![Golang Services](https://img.shields.io/badge/Golang%20Services-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-
-**Cloud / DevOps / SRE:**  
-![Google Cloud](https://img.shields.io/badge/GCP-%234285F4.svg?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%2300BFFF.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326CE5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-%2300BFFF.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-%23000000.svg?style=for-the-badge&logo=linux&logoColor=white)
-
-**Data Engineering (GCP):**  
-![BigQuery](https://img.shields.io/badge/BigQuery-%234285F4.svg?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Dataflow](https://img.shields.io/badge/Dataflow-%234285F4.svg?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Pub/Sub](https://img.shields.io/badge/Pub%2FSub-%234285F4.svg?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Vertex AI](https://img.shields.io/badge/Vertex%20AI-%234285F4.svg?style=for-the-badge&logo=googlecloud&logoColor=white)
-
-**Databases:**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23336791.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-%230073A9.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**OS / Tools:**  
-![Linux](https://img.shields.io/badge/Linux-%23000000.svg?style=for-the-badge&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-
-**SRE / Reliability Focus:**  
-<p>Observability • Monitoring • Logging • Alerting • High Availability • Scalability • Fault Tolerance • System Design • Incident Response • Performance Optimization • Distributed Systems • Data Pipelines (Batch & Streaming)</p>
-
-
-
-#### Latest Project
-
-**Gochat-ws** — Real-time WebSocket chat app built with Go  
-GitHub: https://github.com/aminlo/Gochat-ws  
-Live demo: https://gochat-proj.web.app/
-
-
-
-#### Contact
-
-LinkedIn: https://www.linkedin.com/in/amin-loui-osman/  
-Email: aminlouiosman@gmail.com
-
-
-
-###
-###
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aminlo/aminlo/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminlo/aminlo/output/pacman-contribution-graph.svg">
-  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/aminlo/aminlo/output/pacman-contribution-graph.svg">
-</picture>
+**Latest:** [Gochat-ws](https://github.com/aminlo/Gochat-ws) (Go WebSocket chat · [demo](https://gochat-proj.web.app/))  
+[LinkedIn](https://www.linkedin.com/in/amin-loui-osman/) · aminlouiosman@gmail.com
